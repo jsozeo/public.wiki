@@ -34,7 +34,7 @@ La mission se déroule à partir de la date défini sur le Devis. Les jours d’
 
 Le contrat est signé soit pour une durée indéterminée et peut être annulé par les deux parties sur simple notification expresse par voie de courrier électronique, soit si c’est précisé dans les Offres sur une durée d’engagement déterminée.
 
-Les jours d’intervention seront définis, d’un mois sur l’autre en fonction des besoins du Client, par voie de courrier électronique. Le lieu de la prestation pourra s’opérer soit au sein des locaux du Client, soit directement au sein des locaux de l’Agence sans prise en charge, situé 375 bis, avenue Leon FERRAT 13100 LE THOLONET.
+Les jours d’intervention seront définis, d’un mois sur l’autre en fonction des besoins du Client, par voie de courrier électronique. Le lieu de la prestation pourra s’opérer soit au sein des locaux du Client, soit directement au sein des locaux de l’Agence sans prise en charge, situé 7 RUE JEAN FANDARD, 77330 OZOIR LA FERRIÈRE.
 
 **Article 5. Budget, Facturation et règlement.**
 
