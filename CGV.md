@@ -102,7 +102,7 @@ Si l’événement venait à durer plus de 30 jours à compter de la date de sur
 
 **Article 13. Attribution de juridiction**
 
-Tout différend au sujet de l’application des présentes conditions générales de vente et de leur interprétation, de leur exécution et des contrats conclus par L'Agence, ou au paiement du prix, sera porté devant le tribunal de commerce d’Aix en Provence, quel que soit le lieu de l’exécution dudit contrat, et du paiement, et le mode de paiement, et même en cas d’appel en garantie ou de pluralité de défendeurs. L’attribution de compétence étant générale, elle s’applique qu’il s’agisse d’une demande principale, d’une demande incidente, d’une action au fond ou d’un référé.
+Tout différend au sujet de l’application des présentes conditions générales de vente et de leur interprétation, de leur exécution et des contrats conclus par L'Agence, ou au paiement du prix, sera porté devant le tribunal de commerce de MELUN, quel que soit le lieu de l’exécution dudit contrat, et du paiement, et le mode de paiement, et même en cas d’appel en garantie ou de pluralité de défendeurs. L’attribution de compétence étant générale, elle s’applique qu’il s’agisse d’une demande principale, d’une demande incidente, d’une action au fond ou d’un référé.
 
 En outre, en cas d’action judiciaire ou toute autre action en recouvrement de créances par L'Agence, les frais de sommation, de justice, ainsi que les honoraires d’avocat et d’huissier, et tous les frais annexes seront à la charge le Client fautif, ainsi que les frais liés ou découlant du non-respect par le Client des conditions de paiement ou d’exécution du contrat.
 
@@ -126,4 +126,4 @@ Le fait pour L'Agence de ne pas se prévaloir à un moment donné de l’une que
 
 **Article 18. Droit applicable**
 
-Toute question relative aux présentes conditions générales de vente ainsi qu’aux interventions qu’elles régissent, qui ne serait pas traitée par les présentes stipulations contractuelles, sera régie par la loi française à l’exclusion de tout autre droit. Tout litige pouvant survenir entre les Parties à l’occasion de l’exécution du présent contrat devra être porté devant le tribunal de commerce d’Aix en Provence.
+Toute question relative aux présentes conditions générales de vente ainsi qu’aux interventions qu’elles régissent, qui ne serait pas traitée par les présentes stipulations contractuelles, sera régie par la loi française à l’exclusion de tout autre droit. Tout litige pouvant survenir entre les Parties à l’occasion de l’exécution du présent contrat devra être porté devant le tribunal de commerce de MELUN.
