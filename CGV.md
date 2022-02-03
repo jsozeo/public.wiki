@@ -1,6 +1,6 @@
 **CONDITIONS GÉNÉRALES DE VENTES**
 
-**Version 08 novembre 2021**
+**Version 03 février 2022**
 
 **Conditions Générales de Ventes**
 
@@ -22,7 +22,7 @@ Il a été convenu ce qui suit :
 
 **ARTICLE 2. Contexte de la mission**.
 
-Le Client fait appel à l’Agence afin qu’elle l’assiste et l’accompagne dans la mise en œuvre de ses nouveaux leviers d’acquisition.
+Le Client fait appel à l’Agence afin qu’elle l’assiste et l’accompagne dans la mise en œuvre de HubSpot.
 
 **ARTICLE 3. Définition de la mission.**
 
